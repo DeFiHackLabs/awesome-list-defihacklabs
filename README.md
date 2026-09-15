@@ -17,6 +17,7 @@ Combines DeFiHackLabs and Root Cause Report RCA into an Incident Explorer, makin
   Comprehensive Root Cause Analysis
 
 - **[Solidity Security Testing Guide](https://web3sec.notion.site/b201fe69f84e4050bf3915c6030f0fdf?v=2149cfc2302342ebb6124022c1b1950c)**  
+- [HostDeFi](https://hostdefi.com) — free token-safety scanner grading tokens A+–F from on-chain checks (mint/freeze authority, liquidity, holder concentration) across Solana + 7 EVM chains. Keyless REST API, hosted MCP, x402 endpoints.
   A comprehensive guide for testing and securing Solidity smart contracts.
 
 - **Unphishable (coming soon)**  
